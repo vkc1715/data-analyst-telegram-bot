@@ -1,0 +1,8 @@
+google-genai
+flask
+requests
+pandas
+numpy
+openpyxl
+python-dotenv
+gunicorn
